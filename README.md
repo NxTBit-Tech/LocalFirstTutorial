@@ -1,3 +1,3 @@
-#Local First
+# Zepto for Students
 
-"This is the local repositories information"
+Our app Serves as a hyperlocal delivery application for students in specific .
